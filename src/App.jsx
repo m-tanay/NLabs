@@ -13,7 +13,7 @@ import Contact from './pages/Contact'
 import Privacy from './pages/Privacy'
 import Terms from './pages/Terms'
 
-const SITE = 'https://nexbeelabs.com'
+const SITE = 'https://nexbeelabs.com.au'
 const OG_IMAGE = `${SITE}/assets/og-image.jpg`
 
 const SEO = {

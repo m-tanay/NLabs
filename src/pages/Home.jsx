@@ -46,7 +46,7 @@ function Hero() {
           <div className="nb-mock-panel">
             <div className="nb-mock-header">
               <div className="nb-mock-dots"><span /><span /><span /></div>
-              <div className="nb-mock-url">nexbeelabs.com/dashboard</div>
+              <div className="nb-mock-url">nexbeelabs.com.au/dashboard</div>
             </div>
             <div className="nb-mock-body">
               <div className="nb-mock-title-row">
@@ -593,7 +593,7 @@ function ContactCTA() {
               Tell us what you're working on. We'll get back to you within 24 hours — usually faster.
             </p>
             <div style={{display:'flex',gap:16,justifyContent:'center',flexWrap:'wrap',marginBottom:28}}>
-              <a href="mailto:hello@nexbeelabs.com" className="nb-btn nb-btn-grad">Start a conversation <ArrowRight size={16} /></a>
+              <a href="mailto:hello@nexbeelabs.com.au" className="nb-btn nb-btn-grad">Start a conversation <ArrowRight size={16} /></a>
               <a href="#services" className="nb-btn nb-btn-ghost">See our services</a>
             </div>
             <div className="nb-cta-strip">

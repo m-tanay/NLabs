@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /assets/
 
-Sitemap: https://nexbeelabs.com/sitemap.xml
+Sitemap: https://nexbeelabs.com.au/sitemap.xml

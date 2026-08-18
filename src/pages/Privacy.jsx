@@ -50,7 +50,7 @@ const sections = [
     title: '7. Your Rights',
     body: [
       'Under the Australian Privacy Principles (APPs) in the Privacy Act 1988 (Cth), you have the right to: access the personal information we hold about you (APP 12); request correction of inaccurate, out-of-date, or incomplete information (APP 13); request deletion of your data where we are not required to retain it for legal or business purposes; and object to or ask us to restrict certain processing.',
-      'To exercise any of these rights, please contact us at hello@nexbeelabs.com. We will respond to your request within 30 days.',
+      'To exercise any of these rights, please contact us at hello@nexbeelabs.com.au. We will respond to your request within 30 days.',
       'If you are not satisfied with how we have handled your personal information or responded to your request, you have the right to lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at oaic.gov.au or by calling 1300 363 992. We would appreciate the opportunity to resolve any concerns directly before you take this step.',
     ],
   },
@@ -70,7 +70,7 @@ const sections = [
   {
     title: '10. Contact Us',
     body: [
-      'If you have any questions about this Privacy Policy or our privacy practices, please contact us at hello@nexbeelabs.com or via our contact form. We are happy to address any concerns you may have.',
+      'If you have any questions about this Privacy Policy or our privacy practices, please contact us at hello@nexbeelabs.com.au or via our contact form. We are happy to address any concerns you may have.',
     ],
   },
 ]
@@ -107,7 +107,7 @@ export default function Privacy() {
                 </div>
               ))}
               <div className="nb-legal-footer-note">
-                <p>Questions? Email us at <a href="mailto:hello@nexbeelabs.com" className="nb-legal-link">hello@nexbeelabs.com</a> — we'll reply within 2 business days.</p>
+                <p>Questions? Email us at <a href="mailto:hello@nexbeelabs.com.au" className="nb-legal-link">hello@nexbeelabs.com.au</a> — we'll reply within 2 business days.</p>
                 <NavLink to="/contact" className="nb-btn nb-btn-grad" style={{marginTop:24,display:'inline-flex'}}>Get in touch</NavLink>
               </div>
             </div>

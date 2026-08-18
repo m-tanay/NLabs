@@ -88,7 +88,7 @@ const sections = [
   {
     title: '12. Contact Us',
     body: [
-      'If you have any questions about these Terms of Service, please contact us at hello@nexbeelabs.com. We are committed to resolving concerns fairly and promptly.',
+      'If you have any questions about these Terms of Service, please contact us at hello@nexbeelabs.com.au. We are committed to resolving concerns fairly and promptly.',
     ],
   },
 ]
@@ -125,7 +125,7 @@ export default function Terms() {
                 </div>
               ))}
               <div className="nb-legal-footer-note">
-                <p>Questions about these terms? Email us at <a href="mailto:hello@nexbeelabs.com" className="nb-legal-link">hello@nexbeelabs.com</a> — we'll respond within 2 business days.</p>
+                <p>Questions about these terms? Email us at <a href="mailto:hello@nexbeelabs.com.au" className="nb-legal-link">hello@nexbeelabs.com.au</a> — we'll respond within 2 business days.</p>
                 <NavLink to="/contact" className="nb-btn nb-btn-grad" style={{marginTop:24,display:'inline-flex'}}>Get in touch</NavLink>
               </div>
             </div>

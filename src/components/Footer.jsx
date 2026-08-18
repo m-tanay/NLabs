@@ -16,8 +16,8 @@ export default function Footer() {
             </NavLink>
             <p className="nb-footer-desc">Nexbee provides technology and digital solutions designed to support modern businesses.</p>
             <div className="nb-footer-contact">
-              <a href="mailto:hello@nexbeelabs.com" className="nb-footer-contact-item">
-                <Mail size={13} /><span>hello@nexbeelabs.com</span>
+              <a href="mailto:hello@nexbeelabs.com.au" className="nb-footer-contact-item">
+                <Mail size={13} /><span>hello@nexbeelabs.com.au</span>
               </a>
               <a href="tel:+61415340554" className="nb-footer-contact-item">
                 <Phone size={13} /><span>+61 415 340 554</span>

@@ -353,7 +353,7 @@ export default function Contact() {
 
                   <div className="nb-contact-aside-details">
                     {[
-                      { Icon: Mail,  val: 'hello@nexbeelabs.com',      href: 'mailto:hello@nexbeelabs.com', color:'#00f0ff' },
+                      { Icon: Mail,  val: 'hello@nexbeelabs.com.au',      href: 'mailto:hello@nexbeelabs.com.au', color:'#00f0ff' },
                       { Icon: Phone, val: '+61 415 340 554',                          href: 'tel:+61415340554',            color:'#7928ca' },
                       { Icon: Clock, val: 'Mon–Sun, 8:00 AM – 7:00 PM AEST',        href: null,                          color:'#ff0080' },
                       { Icon: Globe, val: '30 South Terrace, Punchbowl 2196, NSW 🇦🇺', href: null,                       color:'#00f0ff' },
@@ -455,7 +455,7 @@ export default function Contact() {
 
                     {status === 'error' && (
                       <p className="nb-form-error">
-                        Something went wrong. Email us directly at hello@nexbeelabs.com
+                        Something went wrong. Email us directly at hello@nexbeelabs.com.au
                       </p>
                     )}
 

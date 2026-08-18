@@ -6,7 +6,7 @@ const MeetLogo = ({ size = 14 }) => (
 )
 
 const FORMSPREE_ID = 'mrevjlll'
-const AGENCY_EMAIL = 'hello@nexbeelabs.com'
+const AGENCY_EMAIL = 'hello@nexbeelabs.com.au'
 
 const services = [
   'AI Agents & Automation',
